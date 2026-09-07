@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 
 const Hero = () => {
   return (
-    <section className="relative flex items-center justify-center overflow-hidden hero-padding-top pb-24 md:pb-32 bg-[url(/images/home/hero-bg.webp)] bg-cover bg-center">
+    <section className="relative flex items-center justify-center overflow-hidden hero-padding-top pb-24 md:pb-32 bg-[url(/images/home/hero-bg.webp)] h-screen bg-cover bg-center">
       <div className="container mx-auto px-6 relative z-10">
         <div className="max-w-4xl mx-auto text-center">
           <StaggerContainer>

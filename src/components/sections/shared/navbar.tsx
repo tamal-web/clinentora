@@ -39,6 +39,7 @@ const products = [
 ];
 
 const navLinks = [
+  // { name: "Home", href: "/" },
   { name: "Services", href: "/services" },
   { name: "About", href: "/about" },
   { name: "Contact", href: "/contact" },
@@ -49,16 +50,16 @@ const Navbar = () => {
   const [isOpen, setIsOpen] = React.useState(false);
 
   return (
-    <header className="w-full md:top-10 top-6 mx-auto absolute z-40">
-      <Container className="flex justify-between items-center">
+    <header className="w-full md:top-8 top-6 mx-auto absolute z-40">
+      <Container className="flex justify-between items-center max-w-[1462px] ">
         <Link
           to="/"
           className="flex items-center space-x-2 xl:w-[35%] md:w-[30%] w-fit"
         >
           <img
-            src="/images/common/logo.svg"
+            src="/images/common/logo.png"
             alt="Clinentora"
-            className="h-[3.5rem] w-auto"
+            className="h-[2.2rem] w-auto object-contain"
           />
         </Link>
 
@@ -145,6 +146,17 @@ const Navbar = () => {
         {/* <!-- Desktop --> */}
         <NavigationMenu className="hidden lg:block mx-auto">
           <NavigationMenuList className="gap-1">
+            <NavigationMenuItem>
+              <NavigationMenuLink asChild>
+                <Link
+                  to={"/"}
+                  className="px-4 py-2 text-white hover:text-primary transition-colors"
+                >
+                  {"Home"}
+                </Link>
+              </NavigationMenuLink>
+            </NavigationMenuItem>
+
             <NavigationMenuItem>
               <NavigationMenuTrigger className="text-white bg-transparent hover:bg-transparent data-[state=open]:bg-transparent hover:text-primary">
                 Products

@@ -52,9 +52,12 @@ const Team = () => {
                   {member.title}
                 </span>
               </div>
+              {/*
+                  
               <p className="text-sm text-muted-foreground leading-relaxed flex-1 opacity-60">
                 {member.bio}
               </p>
+                  */}
               <a
                 href={member.linkedin}
                 target="_blank"

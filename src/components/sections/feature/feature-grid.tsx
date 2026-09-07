@@ -14,6 +14,7 @@ import {
   FileText,
   Lock,
   Layers,
+  Sparkles,
 } from "lucide-react";
 
 const qlerklyFeatures = [
@@ -60,20 +61,20 @@ const lexoraFeatures = [
     id: 1,
     title: "AI-powered Automations",
     description: "Automates workflows in plain language.",
-    icon: Bot,
+    icon: Sparkles,
   },
-  {
-    id: 2,
-    title: "E-Discovery",
-    description: "Instant search across all documents.",
-    icon: Search,
-  },
-  {
-    id: 3,
-    title: "Contract Lifecycle",
-    description: "Draft to renewal, fully managed.",
-    icon: FileText,
-  },
+  // {
+  //   id: 2,
+  //   title: "E-Discovery",
+  //   description: "Instant search across all documents.",
+  //   icon: Search,
+  // },
+  // {
+  //   id: 3,
+  //   title: "Contract Lifecycle",
+  //   description: "Draft to renewal, fully managed.",
+  //   icon: FileText,
+  // },
   {
     id: 4,
     title: "Risk Detection",
@@ -86,12 +87,12 @@ const lexoraFeatures = [
     description: "Connected to courts, auto-updated rules.",
     icon: Layers,
   },
-  {
-    id: 6,
-    title: "Privacy & Security",
-    description: "Encrypted, role-based, zero data training.",
-    icon: Lock,
-  },
+  // {
+  //   id: 6,
+  //   title: "Privacy & Security",
+  //   description: "Encrypted, role-based, zero data training.",
+  //   icon: Lock,
+  // },
 ];
 
 interface FeatureGridProps {

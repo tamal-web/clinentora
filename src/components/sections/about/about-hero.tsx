@@ -31,16 +31,20 @@ const AboutHero = () => {
           {/* CTA */}
           <AnimateOnView blur once delay={0.2}>
             <div className="flex flex-wrap gap-4">
+              {/*
+                 *
+
               <Button asChild>
                 <Link to="/contact">Request a Demo</Link>
               </Button>
-              <Button
+                         <Button
                 asChild
                 variant="outline"
                 className="px-6 hover:bg-neutral-900 hover:text-white"
               >
                 <Link to="/features">Explore Features</Link>
               </Button>
+                 */}
             </div>
           </AnimateOnView>
         </StaggerContainer>

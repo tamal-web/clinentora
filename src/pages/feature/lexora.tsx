@@ -19,15 +19,34 @@ const LexoraPage = () => {
       </Helmet>
       <FeatureHero
         productName="Lexora"
-        productLogo="/logos/Lexora.png"
-        tagline="Legal work on autopilot."
+        productLogo="/logos/lexora.png"
+        productImage="/ss/lexora_ss4.png"
+        tagline="Legal work on"
+        tagline2="autopilot."
         description="An intelligent docketing platform that automates case management, deadlines, and routine tasks to help legal teams work faster and more efficiently."
       />
+
+      <div className="flex flex-row justify-center mb-[6rem]">
+        <img
+          src="/lf/c.webp"
+          className="max-w-[80rem] w-[90%] px-10 pointer-events-none md:flex hidden"
+        />
+        <img
+          src="/lf/cm.webp"
+          className="max-w-[80rem] w-[93%] md:w-[90%] px-2 md:px-10 pointer-events-none md:hidden flex"
+        />
+      </div>
       <FeatureGrid product="lexora" />
+      {/*
+         *
       <Features product="lexora" />
+         */}
       <FeatureIntegration />
       <ComparisonTable />
+      {/*
+         *
       <FeatureGrowth />
+         */}
     </Layout>
   );
 };

@@ -1,15 +1,15 @@
-import Container from '@/components/container'
-import { AnimateOnView } from '@/components/ui/motion/animate-on-view'
-import { StaggerContainer } from '@/components/ui/motion/stagger'
+import Container from "@/components/container";
+import { AnimateOnView } from "@/components/ui/motion/animate-on-view";
+import { StaggerContainer } from "@/components/ui/motion/stagger";
 
 interface FeatureSectionProps {
-  badge?: string
-  title: string
-  description: string
-  bullets?: string[]
-  imageSrc?: string
-  imageAlt?: string
-  imagePosition?: 'left' | 'right'
+  badge?: string;
+  title: string;
+  description: string;
+  bullets?: string[];
+  imageSrc?: string;
+  imageAlt?: string;
+  imagePosition?: "left" | "right";
 }
 
 const FeatureSection = ({
@@ -19,7 +19,7 @@ const FeatureSection = ({
   bullets,
   imageSrc,
   imageAlt,
-  imagePosition = 'right',
+  imagePosition = "right",
 }: FeatureSectionProps) => {
   const content = (
     <div className="flex flex-col justify-center gap-4">
@@ -29,11 +29,16 @@ const FeatureSection = ({
         </span>
       )}
       <h2 className="h3 text-white">{title}</h2>
-      <p className="text-muted-foreground text-sm leading-relaxed">{description}</p>
+      <p className="text-muted-foreground text-sm leading-relaxed">
+        {description}
+      </p>
       {bullets && bullets.length > 0 && (
         <ul className="space-y-2 mt-1">
           {bullets.map((b, i) => (
-            <li key={i} className="flex items-start gap-2 text-sm text-muted-foreground">
+            <li
+              key={i}
+              className="flex items-start gap-2 text-sm text-muted-foreground"
+            >
               <span className="text-primary mt-0.5">✓</span>
               <span>{b}</span>
             </li>
@@ -41,49 +46,64 @@ const FeatureSection = ({
         </ul>
       )}
     </div>
-  )
+  );
 
   const image = (
     <div className="flex items-center justify-center rounded-2xl overflow-hidden border border-border bg-card/40 min-h-[240px]">
       {imageSrc ? (
-        <img src={imageSrc} alt={imageAlt || title} className="w-full h-full object-cover" />
+        <img
+          src={imageSrc}
+          alt={imageAlt || title}
+          className="w-full h-full object-cover"
+        />
       ) : (
-        <p className="text-muted-foreground text-sm p-8 text-center">Screenshot coming soon</p>
+        <p className="text-muted-foreground text-sm p-8 text-center">
+          Screenshot coming soon
+        </p>
       )}
     </div>
-  )
+  );
 
   return (
-    <div className={`grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-center`}>
-      {imagePosition === 'left' ? (
+    <div
+      className={`grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-center`}
+    >
+      {imagePosition === "left" ? (
         <>
-          <AnimateOnView blur delay={0.1}>{image}</AnimateOnView>
-          <AnimateOnView blur delay={0.2}>{content}</AnimateOnView>
+          <AnimateOnView blur delay={0.1}>
+            {image}
+          </AnimateOnView>
+          <AnimateOnView blur delay={0.2}>
+            {content}
+          </AnimateOnView>
         </>
       ) : (
         <>
-          <AnimateOnView blur delay={0.1}>{content}</AnimateOnView>
-          <AnimateOnView blur delay={0.2}>{image}</AnimateOnView>
+          <AnimateOnView blur delay={0.1}>
+            {content}
+          </AnimateOnView>
+          <AnimateOnView blur delay={0.2}>
+            {image}
+          </AnimateOnView>
         </>
       )}
     </div>
-  )
-}
+  );
+};
 
 // ─── Qlerkly feature sections ─────────────────────────────────────────────────
 
 const QlerklyFeatures = () => (
   <section className="md:py-[60px] py-12 bg-background">
     <Container className="space-y-20 md:space-y-32">
-
       <FeatureSection
         badge="Case Management"
         title="All your cases, in one place"
+        imageSrc="/qf/m.png"
         description="Create matters, assign teams, and track every case from intake to close — no switching between tools."
         bullets={[
-          "Full matter history, notes, and documents in one view",
-          "Assign tasks and track who's responsible",
-          "Status visible to the whole team instantly",
+          "Matter history, notes, and files in one view",
+          "Assign tasks and track ownership instantly",
         ]}
         imagePosition="right"
       />
@@ -91,11 +111,11 @@ const QlerklyFeatures = () => (
       <FeatureSection
         badge="Deadline Tracking"
         title="Never miss a critical date"
+        imageSrc="/qf/date.png"
         description="Manually log key dates and let Qlerkly surface what's coming up — so nothing slips through."
         bullets={[
-          "Centralised deadline calendar per matter",
-          "Alert rules for upcoming and overdue dates",
-          "Reminders routed to the right team member",
+          "Centralised deadlines for every matter",
+          "Alerts and reminders for upcoming dates",
         ]}
         imagePosition="left"
       />
@@ -103,15 +123,16 @@ const QlerklyFeatures = () => (
       <FeatureSection
         badge="Document Management"
         title="Documents where you need them"
+        imageSrc="/qf/document.png"
         description="Upload, organise, and access every file tied to a matter — no more searching email threads."
         bullets={[
-          "Files attached directly to matters and tasks",
-          "Version history and download access",
-          "Role-based visibility per team member",
+          "Files linked directly to matters and tasks",
+          "Version history with role-based access",
         ]}
         imagePosition="right"
       />
-
+      {/*
+         *
       <FeatureSection
         badge="Audit & Compliance"
         title="Full control, always"
@@ -123,17 +144,16 @@ const QlerklyFeatures = () => (
         ]}
         imagePosition="left"
       />
-
+         */}
     </Container>
   </section>
-)
+);
 
 // ─── Lexora feature sections ───────────────────────────────────────────────────
 
 const LexoraFeatures = () => (
   <section className="md:py-[60px] py-12 bg-background">
     <Container className="space-y-20 md:space-y-32">
-
       <FeatureSection
         badge="Agentic AI"
         title="Tell it what to do. It handles the rest."
@@ -193,19 +213,18 @@ const LexoraFeatures = () => (
         ]}
         imagePosition="right"
       />
-
     </Container>
   </section>
-)
+);
 
 // ─── Exported component ───────────────────────────────────────────────────────
 
 interface FeaturesProps {
-  product: 'qlerkly' | 'lexora'
+  product: "qlerkly" | "lexora";
 }
 
 const Features = ({ product }: FeaturesProps) => {
-  return product === 'lexora' ? <LexoraFeatures /> : <QlerklyFeatures />
-}
+  return product === "lexora" ? <LexoraFeatures /> : <QlerklyFeatures />;
+};
 
-export default Features
+export default Features;

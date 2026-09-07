@@ -12,7 +12,10 @@ const About = () => {
   return (
     <Layout>
       <AboutHero />
-      <LogoTicker />
+      {/*
+               <LogoTicker />
+
+         */}
       <ConfidenceSection />
       <InnovationSection />
       {/*

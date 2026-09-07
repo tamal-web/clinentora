@@ -5,7 +5,7 @@ import Container from "@/components/container";
 
 const stats = [
   { value: "50+", label: "Projects delivered" },
-  { value: "98%", label: "On-time completion rate" },
+  { value: "99.9%", label: "On-time completion rate" },
   { value: "3", label: "Core service areas" },
 ];
 

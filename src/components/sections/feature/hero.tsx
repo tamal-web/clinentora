@@ -1,4 +1,3 @@
-
 import Container from "@/components/container";
 import { AnimateOnView } from "@/components/ui/motion/animate-on-view";
 import { StaggerContainer } from "@/components/ui/motion/stagger";
@@ -9,15 +8,35 @@ interface FeatureHeroProps {
   productName: string;
   productLogo: string;
   tagline: string;
+  tagline2?: string;
+  tagline3?: string;
   description: string;
   productImage?: string;
 }
 
-const FeatureHero = ({ productName, productLogo, tagline, description, productImage }: FeatureHeroProps) => {
+const FeatureHero = ({
+  productName,
+  productLogo,
+  tagline,
+  tagline2,
+  tagline3,
+  description,
+  productImage,
+}: FeatureHeroProps) => {
   const practiceAreas = [
-    "Litigation", "Corporate M&A", "Commercial Contracts", "Immigration",
-    "Regulatory", "Real Estate", "Tax Controversy", "Environmental",
-    "Healthcare", "IP Prosecution", "Patent Litigation", "Trademark", "Copyright",
+    "Litigation",
+    "Corporate M&A",
+    "Commercial Contracts",
+    "Immigration",
+    "Regulatory",
+    "Real Estate",
+    "Tax Controversy",
+    "Environmental",
+    "Healthcare",
+    "IP Prosecution",
+    "Patent Litigation",
+    "Trademark",
+    "Copyright",
   ];
 
   return (
@@ -28,13 +47,19 @@ const FeatureHero = ({ productName, productLogo, tagline, description, productIm
             <img
               src={productLogo}
               alt={productName}
-              className="h-12 w-auto mb-6 mx-auto"
+              className="h-7 md:h-12 w-auto mb-2 md:mb-5 mx-auto"
             />
-            <h1 className="h1 mb-5">{tagline}</h1>
+            <h1 className="h1 mb-5">
+              {tagline + " "}{" "}
+              <span className="italic text-[#9558D9] ">{tagline2}</span>{" "}
+              <span className="italic text-[#926768]">{tagline3}</span>{" "}
+            </h1>
           </AnimateOnView>
 
           <AnimateOnView once blur delay={0.1}>
-            <p className="text-lg text-muted-foreground mb-8">{description}</p>
+            <p className="text-[1rem] text-muted-foreground mb-8">
+              {description}
+            </p>
           </AnimateOnView>
 
           <AnimateOnView once blur delay={0.2}>
@@ -49,7 +74,7 @@ const FeatureHero = ({ productName, productLogo, tagline, description, productIm
         {/* Product Image */}
         {productImage ? (
           <AnimateOnView once blur delay={0.3}>
-            <div className="mt-12 rounded-2xl overflow-hidden border border-border max-w-4xl mx-auto">
+            <div className="mt-12 rounded-2xl overflow-hidden border-0 border-border max-w-4xl mx-auto">
               <img
                 src={productImage}
                 alt={`${productName} platform`}
@@ -60,14 +85,20 @@ const FeatureHero = ({ productName, productLogo, tagline, description, productIm
         ) : (
           <AnimateOnView once blur delay={0.3}>
             <div className="mt-12 rounded-2xl border border-border border-dashed max-w-4xl mx-auto bg-card/30 flex items-center justify-center min-h-[300px]">
-              <p className="text-muted-foreground text-sm">Product screenshot coming soon</p>
+              <p className="text-muted-foreground text-sm">
+                Product screenshot coming soon
+              </p>
             </div>
           </AnimateOnView>
         )}
       </Container>
 
       {/* Practice Area Pills */}
-      <AnimateOnView y={40} delay={0.4} className="relative w-full overflow-hidden">
+      <AnimateOnView
+        y={40}
+        delay={0.4}
+        className="relative w-full overflow-hidden"
+      >
         <div className="flex flex-wrap justify-center gap-3 md:gap-4 px-6 max-w-4xl mx-auto">
           {practiceAreas.map((area) => (
             <span

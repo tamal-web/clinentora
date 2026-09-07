@@ -13,52 +13,52 @@ import {
 const cards = [
   {
     id: 1,
-    title: "Agentic AI that works for you",
+    title: "Agents that works for you",
     description:
-      "Tell it what to do in plain language. The AI handles workflows, reads your emails, assigns tasks, and automates repetitive work — so your team focuses on clients.",
-    imageSrc: "images/home/feature-1.png",
+      "Tell it what to do. AI handles emails, tasks, and repetitive work.",
+    imageSrc: "images/home/feature-agentic.png",
     imageAlt: "Agentic AI automating legal workflows",
     overlayData: {
-      src: "images/home/feature-stat-1.webp",
+      src: "images/home/feature-agentic.webp",
       alt: "AI workflow summary",
       className: "aspect-[203/188] w-full max-w-[203px] hidden",
     },
     overlayPosition: "bottom-left" as const,
   },
-  {
-    id: 2,
-    title: "E-Discovery across all matters",
-    description:
-      "Find any document, communication, or case file in seconds. Search across your entire matter history without digging through folders or emailing colleagues.",
-    imageSrc: "images/home/feature-2.webp",
-    imageAlt: "E-Discovery search interface",
-    overlayData: {
-      src: "images/home/feature-stat-2.png",
-      alt: "Search results panel",
-      className: "aspect-[244/130] w-full max-w-[244px] hidden",
-    },
-    overlayPosition: "bottom-left" as const,
-  },
-  {
-    id: 3,
-    title: "Contract lifecycle, start to finish",
-    description:
-      "Draft, review, approve, and track every contract in one place. Get alerts before renewals and expirations — never let a contract lapse unnoticed.",
-    imageSrc: "images/home/feature-3.webp",
-    imageAlt: "Contract lifecycle management dashboard",
-    overlayData: {
-      src: "images/home/feature-stat-3.png",
-      alt: "Contract status panel",
-      className: "aspect-[173/180] w-full max-w-[173px]",
-    },
-    overlayPosition: "bottom-left" as const,
-  },
+  // {
+  //   id: 2,
+  //   title: "E-Discovery across all matters",
+  //   description:
+  //     "Find any document, communication, or case file in seconds. Search across your entire matter history without digging through folders or emailing colleagues.",
+  //   imageSrc: "images/home/feature-2.webp",
+  //   imageAlt: "E-Discovery search interface",
+  //   overlayData: {
+  //     src: "images/home/feature-stat-2.png",
+  //     alt: "Search results panel",
+  //     className: "aspect-[244/130] w-full max-w-[244px] hidden",
+  //   },
+  //   overlayPosition: "bottom-left" as const,
+  // },
+  // {
+  //   id: 3,
+  //   title: "Contract lifecycle, start to finish",
+  //   description:
+  //     "Draft, review, approve, and track every contract in one place. Get alerts before renewals and expirations — never let a contract lapse unnoticed.",
+  //   imageSrc: "images/home/feature-3.webp",
+  //   imageAlt: "Contract lifecycle management dashboard",
+  //   overlayData: {
+  //     src: "images/home/feature-stat-3.png",
+  //     alt: "Contract status panel",
+  //     className: "aspect-[173/180] w-full max-w-[173px]",
+  //   },
+  //   overlayPosition: "bottom-left" as const,
+  // },
   {
     id: 4,
     title: "Connected to courts and authorities",
     description:
-      "Directly integrated with local and international legal authorities. Rules update automatically so your deadlines are always accurate.",
-    imageSrc: "images/home/feature-1.png",
+      "Integrated with global authorities. Rules update automatically, keeping deadlines accurate.",
+    imageSrc: "images/home/feature-integration.png",
     imageAlt: "Jurisdiction integration with courts",
     overlayData: {
       src: "images/home/feature-stat-1.webp",
@@ -75,13 +75,12 @@ const Features = () => {
       <Container className="space-y-8 md:space-y-20">
         <StaggerContainer className="text-center max-w-xl mx-auto">
           <AnimateOnView blur>
-            <h2 className="h2 mb-6">
-              Everything your firm needs in one place
-            </h2>
+            <h2 className="h2 mb-6">Everything your firm needs in one place</h2>
           </AnimateOnView>
           <AnimateOnView blur delay={0.2}>
             <p className="text-muted-foreground">
-              Built for law firms and legal teams that want to work smarter, not harder.
+              Built for law firms and legal teams that want to work smarter, not
+              harder.
             </p>
           </AnimateOnView>
         </StaggerContainer>
@@ -92,7 +91,7 @@ const Features = () => {
               key={card.id}
               className={`md:sticky md:top-24 z-10 bg-background md:rounded-[30px] rounded-lg`}
             >
-              <FeatureCard imagePosition="right">
+              <FeatureCard imagePosition={index == 1 ? "right" : "left"}>
                 <FeatureCardContent>
                   <FeatureCardTitle>{card.title}</FeatureCardTitle>
                   <FeatureCardDescription>
