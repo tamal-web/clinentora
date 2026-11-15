@@ -26,11 +26,11 @@ import { useAuth } from "@/hooks/use-auth";
 import { Link } from "react-router-dom";
 
 const products = [
-  {
-    name: "Qlerkly",
-    href: "/feature/qlerkly",
-    description: "Reliable case management for legal teams",
-  },
+  // {
+  //   name: "Qlerkly",
+  //   href: "/feature/qlerkly",
+  //   description: "Reliable case management for legal teams",
+  // },
   {
     name: "Lexora",
     href: "/feature/lexora",
@@ -40,7 +40,7 @@ const products = [
 
 const navLinks = [
   // { name: "Home", href: "/" },
-  { name: "Services", href: "/services" },
+  // { name: "Services", href: "/services" },
   { name: "About", href: "/about" },
   { name: "Contact", href: "/contact" },
 ];
