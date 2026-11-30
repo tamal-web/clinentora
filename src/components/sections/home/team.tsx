@@ -7,14 +7,16 @@ const team = [
   {
     img: "/images/common/members/sukhman.webp",
     name: "Sukhmanjeet Singh",
-    title: "CEO & Co-Founder",
+    title: "Partner",
+    // title: "CEO & Co-Founder",
     bio: "Leads product vision, firm relationships, and go-to-market. Shapes the platform through direct conversations with attorneys and legal teams.",
     linkedin: "https://linkedin.com/in/sukhmanjeet-singh-642a63258",
   },
   {
     img: "/images/common/members/tamal.webp",
     name: "Tamal Krishna Chhabra",
-    title: "CTO & Co-Founder",
+    // title: "CTO & Co-Founder",
+    title: "Partner",
     bio: "Leads engineering across document intelligence, AI automation, and security. Focused on making automation reliable enough for high-stakes legal work.",
     linkedin: "https://linkedin.com/in/tamalkrish",
   },
